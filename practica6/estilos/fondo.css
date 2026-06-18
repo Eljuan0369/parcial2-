@@ -1,0 +1,44 @@
+body{
+	background: url("../img/fucho.jpg");
+}
+
+header, main, footer{
+	background: white;
+	width: 70%;
+	margin: 10px auto;
+	padding: 15px;
+	border-radius: 20px;
+}
+
+/*Centrar texto en header y footer*/
+
+header, footer{
+	text-align: center;
+}
+
+
+
+/*texto de caja main, justificado y con mayor interlineado*/
+
+
+main p{
+	text-align: justify;
+	line-height: 32px;
+}
+
+
+main:hover{
+	background: black;
+	color:greenyellow;
+}
+
+header:hover{
+	background: darkorange;
+	color: celeste;
+}
+
+
+footer:hover{
+	background: darkred;
+	color: black;
+}
